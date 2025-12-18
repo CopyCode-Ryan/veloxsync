@@ -1,0 +1,38 @@
+VeloxSync
+Copyright 2024 Coffers Technology
+
+This product includes software developed at
+Coffers Technology (https://coffers.tech).
+
+========================================
+Third Party Dependencies
+========================================
+
+This software includes the following open source components:
+
+- Spring Boot (https://spring.io/projects/spring-boot)
+  Licensed under Apache License 2.0
+
+- HikariCP (https://github.com/brettwooldridge/HikariCP)
+  Licensed under Apache License 2.0
+
+- H2 Database (https://h2database.com)
+  Licensed under MPL 2.0 and EPL 1.0
+
+- OkHttp (https://square.github.io/okhttp/)
+  Licensed under Apache License 2.0
+
+- Jackson (https://github.com/FasterXML/jackson)
+  Licensed under Apache License 2.0
+
+- SLF4J (https://www.slf4j.org)
+  Licensed under MIT License
+
+- Vue.js (https://vuejs.org)
+  Licensed under MIT License
+
+- Naive UI (https://www.naiveui.com)
+  Licensed under MIT License
+
+- Vite (https://vitejs.dev)
+  Licensed under MIT License
